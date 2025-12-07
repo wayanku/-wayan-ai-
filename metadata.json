@@ -1,0 +1,8 @@
+{
+  "name": "Wayan AI 3.0",
+  "description": "A sophisticated AI assistant powered by Gemini 2.5 and 3.0 models, featuring text, image analysis, image generation, video generation (Veo), and real-time voice interaction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
